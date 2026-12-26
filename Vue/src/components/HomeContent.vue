@@ -47,7 +47,7 @@ import { DxSelectBox } from 'devextreme-vue/select-box';
 import type { Employee, Item } from '@/data';
 import { employees, items } from '@/data';
 import { formatter, parser } from '@/utils';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 
 const now = ref(new Date());
 const selectedAlgorithm = ref<string>('javascript');
