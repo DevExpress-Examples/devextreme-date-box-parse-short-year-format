@@ -6,7 +6,7 @@ import type { Format } from 'devextreme/localization';
 import { employees, items } from './data';
 import { formatter, parser } from './utils';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 
 const now = new Date();
 
